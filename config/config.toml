@@ -19,7 +19,6 @@ python = "3.12.14"
 
 uv = "0.12.23"
 
-"npm:@deepseek-ai/dsh" = "latest"
 codex = "latest"
 pi = "latest"
 claude = "latest"
