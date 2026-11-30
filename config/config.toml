@@ -100,6 +100,7 @@ lychee = "0.24.2"
 sd = "1.0.0"
 watchexec = "2.8.0"
 duckdb = "2.0.1"
+ripgrep = "16.0.0"
 
 [dotfiles]
 "~/.config/mise/config.toml" = { mode = "track" }
