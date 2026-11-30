@@ -5316,6 +5316,18 @@ checksum_source = "mise-versions"
 url = "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-win64.zip"
 url_api = "https://api.github.com/repos/protocolbuffers/protobuf/releases/assets/570742465"
 
+[[tools."pypi:mitmproxy"]]
+version = "12.2.3"
+backend = "pypi:mitmproxy"
+specifiers = ["12.2.3"]
+uv = { path = "locks/pypi-mitmproxy/12.2.3", digest = "sha256:dfeda143030d7001a532b345c16ec6a248bc826eda0dff3d581d7425539b426e" }
+
+[[tools."pypi:semgrep"]]
+version = "1.178.0"
+backend = "pypi:semgrep"
+specifiers = ["1.178.0"]
+uv = { path = "locks/pypi-semgrep/1.178.0", digest = "sha256:774ebf479bc9cc68a8f614adec0d1cb6325ba586e963e3eb963cd73c2639876e" }
+
 [[tools.python]]
 version = "3.12.16"
 backend = "core:python"
