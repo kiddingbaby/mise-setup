@@ -5316,6 +5316,24 @@ checksum_source = "mise-versions"
 url = "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-win64.zip"
 url_api = "https://api.github.com/repos/protocolbuffers/protobuf/releases/assets/570742465"
 
+[[tools."pypi:git-filter-repo"]]
+version = "2.47.0"
+backend = "pypi:git-filter-repo"
+specifiers = ["2.47.0"]
+uv = { path = "locks/pypi-git-filter-repo/2.47.0", digest = "sha256:85fd5270c1de7766c27016695a9756dbc09e523af713fd3b7807ba7e3ad49321" }
+
+[[tools."pypi:jc"]]
+version = "1.26.0"
+backend = "pypi:jc"
+specifiers = ["1.26.0"]
+uv = { path = "locks/pypi-jc/1.26.0", digest = "sha256:9b79b0acfca9ba19182a4e8e403c527c26d17aa0c8ead7dc91e4b979ea8c3189" }
+
+[[tools."pypi:jinja2-cli"]]
+version = "1.0.1"
+backend = "pypi:jinja2-cli"
+specifiers = ["1.0.1"]
+uv = { path = "locks/pypi-jinja2-cli/1.0.1", digest = "sha256:328f0e6c8c9389bcbd757eec87d15768a86f4df7e35a3c2c16975b3294a9ef47" }
+
 [[tools."pypi:mitmproxy"]]
 version = "12.2.3"
 backend = "pypi:mitmproxy"
