@@ -70,6 +70,7 @@ promtool = { version = "3.16.0", auto_update = "7d" }
 "go:github.com/cweill/gotests/gotests" = "1.9.0"
 "npm:ccstatusline" = "2.2.34"
 "npm:@slidev/cli" = "53.1.0"
+"npm:@deepseek-ai/dsh" = "0.2.2-rc.5"
 
 [dotfiles]
 "~/.config/mise/config.toml" = { mode = "track" }
