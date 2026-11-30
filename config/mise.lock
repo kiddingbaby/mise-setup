@@ -5518,6 +5518,14 @@ checksum_source = "mise-versions"
 url = "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-windows-x64.zip"
 url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/801243908"
 
+[[tools."pipx:serena-agent"]]
+version = "2.1.0"
+backend = "pipx:serena-agent"
+specifiers = ["2.1.0"]
+
+[tools."pipx:serena-agent".options]
+uvx = "false"
+
 [[tools.pnpm]]
 version = "12.24.0"
 backend = "aqua:pnpm/pnpm"
@@ -5728,11 +5736,6 @@ version = "1.178.0"
 backend = "pypi:semgrep"
 specifiers = ["1.178.0"]
 uv = { path = "locks/pypi-semgrep/1.178.0", digest = "sha256:774ebf479bc9cc68a8f614adec0d1cb6325ba586e963e3eb963cd73c2639876e" }
-
-[[tools."pypi:serena-agent"]]
-version = "2.1.0"
-backend = "pypi:serena-agent"
-specifiers = ["2.1.0"]
 
 [[tools."pypi:yamllint"]]
 version = "1.38.0"
