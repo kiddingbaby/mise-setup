@@ -6,9 +6,17 @@
       "autosave": true,
       "encrypt": false,
       "variants": []
+    },
+    {
+      "path": "config/mise.lock",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
     }
   ],
   "exclude": [],
   "recipients": [],
-  "permissions": {}
+  "permissions": {
+    "config/mise.lock": 384
+  }
 }

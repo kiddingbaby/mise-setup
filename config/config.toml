@@ -85,6 +85,7 @@ task = "3.54.0"
 
 [dotfiles]
 "~/.config/mise/config.toml" = { mode = "track" }
+"~/.config/mise/mise.lock" = { mode = "track" }
 
 [bootstrap.services.mise-history]
 builtin = "history-watch"
