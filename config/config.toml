@@ -90,6 +90,10 @@ task = "3.54.0"
 fd = "10.5.2"
 difftastic = "0.72.0"
 neovim = "0.12.6"
+ast-grep = "0.51.3"
+bat = "0.26.1"
+delta = "0.22.0"
+dust = "1.2.8"
 
 [dotfiles]
 "~/.config/mise/config.toml" = { mode = "track" }
