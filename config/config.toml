@@ -84,6 +84,9 @@ task = "3.54.0"
 "aqua:boyter/scc" = "4.1.0"
 "pypi:mitmproxy" = "12.2.3"
 "pypi:semgrep" = "1.178.0"
+"pypi:jc" = "1.26.0"
+"pypi:git-filter-repo" = "2.47.0"
+"pypi:jinja2-cli" = "1.0.1"
 
 [dotfiles]
 "~/.config/mise/config.toml" = { mode = "track" }
