@@ -82,6 +82,8 @@ protoc = "36.2"
 syft = "1.51.1"
 task = "3.54.0"
 "aqua:boyter/scc" = "4.1.0"
+"pypi:mitmproxy" = "12.2.3"
+"pypi:semgrep" = "1.178.0"
 
 [dotfiles]
 "~/.config/mise/config.toml" = { mode = "track" }
