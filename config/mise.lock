@@ -5518,32 +5518,6 @@ checksum_source = "mise-versions"
 url = "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-windows-x64.zip"
 url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/801243908"
 
-[[tools."pipx:ansible-lint"]]
-version = "26.10.1"
-backend = "pipx:ansible-lint"
-specifiers = ["26.10.1"]
-uv = { path = "locks/pipx-ansible-lint/26.10.1", digest = "sha256:94601af91630c488f0e1132dcd327f055e48120c8ebb69a2c40f05c469324193" }
-
-[[tools."pipx:copier"]]
-version = "9.19.1"
-backend = "pipx:copier"
-specifiers = ["9.19.1"]
-uv = { path = "locks/pipx-copier/9.19.1", digest = "sha256:be880a3b1c2c2b9bfc0ecdc0ee5207c7a3f2002ac2004b701def91500503b1b5" }
-
-[[tools."pipx:serena-agent"]]
-version = "2.1.0"
-backend = "pipx:serena-agent"
-specifiers = ["2.1.0"]
-
-[tools."pipx:serena-agent".options]
-uvx = "false"
-
-[[tools."pipx:yamllint"]]
-version = "1.38.0"
-backend = "pipx:yamllint"
-specifiers = ["1.38.0"]
-uv = { path = "locks/pipx-yamllint/1.38.0", digest = "sha256:e952c2a336a67616e5abd827619bf665aeb7a19525bb15acc306c3eaab45a9f9" }
-
 [[tools.pnpm]]
 version = "12.24.0"
 backend = "aqua:pnpm/pnpm"
@@ -5713,6 +5687,18 @@ checksum_source = "mise-versions"
 url = "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-win64.zip"
 url_api = "https://api.github.com/repos/protocolbuffers/protobuf/releases/assets/570742465"
 
+[[tools."pypi:ansible-lint"]]
+version = "26.10.1"
+backend = "pypi:ansible-lint"
+specifiers = ["26.10.1"]
+uv = { path = "locks/pypi-ansible-lint/26.10.1", digest = "sha256:a2beed44e0d2b78e7fa626dd0e256e40c6a4c5f42df9b81c4c8c7c00625ee39e" }
+
+[[tools."pypi:copier"]]
+version = "9.19.1"
+backend = "pypi:copier"
+specifiers = ["9.19.1"]
+uv = { path = "locks/pypi-copier/9.19.1", digest = "sha256:d9a8becf056b52f06a2163771b161f5ac116ad3b73a218240a1737c0258fc44c" }
+
 [[tools."pypi:git-filter-repo"]]
 version = "2.47.0"
 backend = "pypi:git-filter-repo"
@@ -5743,44 +5729,55 @@ backend = "pypi:semgrep"
 specifiers = ["1.178.0"]
 uv = { path = "locks/pypi-semgrep/1.178.0", digest = "sha256:774ebf479bc9cc68a8f614adec0d1cb6325ba586e963e3eb963cd73c2639876e" }
 
+[[tools."pypi:serena-agent"]]
+version = "2.1.0"
+backend = "pypi:serena-agent"
+specifiers = ["2.1.0"]
+
+[[tools."pypi:yamllint"]]
+version = "1.38.0"
+backend = "pypi:yamllint"
+specifiers = ["1.38.0"]
+uv = { path = "locks/pypi-yamllint/1.38.0", digest = "sha256:a1ff9fb20f067fe2c3330de7aaa882b37ce22e3dba94f5a12d1b7dfce8605dcf" }
+
 [[tools.python]]
-version = "3.13.7"
+version = "3.12.16"
 backend = "core:python"
-specifiers = ["3.13.7"]
+specifiers = ["3.12.16"]
 
 [tools.python."platforms.linux-arm64"]
-checksum = "sha256:0af6c9a17df4d5afdef37825d0cc703264c1a0a94dad825b2b6b6975b524c0d5"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20250918/cpython-3.13.7+20250918-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"
+checksum = "sha256:518e24b37e356775d82d5609cd9d48e27e211381a39ae416381ba696bf76c25c"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16+20261124-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.linux-arm64-musl"]
-checksum = "sha256:b1cc6647c75d550e3cbe9cc6fe8f9eca76e18abbeff52bc56978411adf9227e0"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20250918/cpython-3.13.7+20250918-aarch64-unknown-linux-musl-install_only_stripped.tar.gz"
+checksum = "sha256:58c596296e8d5a60474e04ff2d9ae601d706860cde2e5a92f065c57d2ce90b2b"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16+20261124-aarch64-unknown-linux-musl-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.linux-x64"]
-checksum = "blake3:938b7607873f5d522ce177ba9461efefcd00d832d51a454881d15229e8647c8b"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20250918/cpython-3.13.7+20250918-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+checksum = "sha256:7e1adaea26c959d13aa1120be1ae62a1ea1bb52adcb382679fffe9217e22adff"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16+20261124-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.linux-x64-musl"]
-checksum = "sha256:21d1b942b6fa29cd3924bc4ed77b8b8b85b8263e0e9c8b12120b344054345583"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20250918/cpython-3.13.7+20250918-x86_64-unknown-linux-musl-install_only_stripped.tar.gz"
+checksum = "sha256:da7afb8381ddd5c4356c9c09cd54fe2f79f868c181f04df94264e7965f472db7"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16+20261124-x86_64-unknown-linux-musl-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.macos-arm64"]
-checksum = "sha256:10f26ea5fc7c4d9c012faf372898a801f34b8fd7730c677576263224d56835fe"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20250918/cpython-3.13.7+20250918-aarch64-apple-darwin-install_only_stripped.tar.gz"
+checksum = "sha256:9d6d9d0d85feda3f9cb4eb3e048f0fed21ed280feda087927eaa4fbc7124826f"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16+20261124-aarch64-apple-darwin-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.macos-x64"]
-checksum = "sha256:e640143d4dde2edff1865c3e88e44b046478b790af4f8b3ac4d228e53952dda0"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20250918/cpython-3.13.7+20250918-x86_64-apple-darwin-install_only_stripped.tar.gz"
+checksum = "sha256:6d7ef4efa1adf65f312e6e865040ce03ef8a4bd7e1b45415193295c9ffc0dbdd"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16+20261124-x86_64-apple-darwin-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [tools.python."platforms.windows-x64"]
-checksum = "sha256:bc229e5364699a8456b6ceabde8348c75e62312ffd62631dd1e494a1755a45ed"
-url = "https://github.com/astral-sh/python-build-standalone/releases/download/20250918/cpython-3.13.7+20250918-x86_64-pc-windows-msvc-install_only_stripped.tar.gz"
+checksum = "sha256:96694b50dcfde13d56e40346ddaa552a9cd650290e9b933cecf83c1d82226960"
+url = "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16+20261124-x86_64-pc-windows-msvc-install_only_stripped.tar.gz"
 provenance = "github-attestations"
 
 [[tools.restic]]
