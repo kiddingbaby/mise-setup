@@ -71,6 +71,10 @@ promtool = { version = "3.16.0", auto_update = "7d" }
 "npm:ccstatusline" = "2.2.34"
 "npm:@slidev/cli" = "53.1.0"
 "npm:@deepseek-ai/dsh" = "0.2.2-rc.5"
+act = "0.2.98"
+dagger = "0.21.12"
+grpcurl = "1.9.4"
+grype = "0.122.1"
 
 [dotfiles]
 "~/.config/mise/config.toml" = { mode = "track" }
