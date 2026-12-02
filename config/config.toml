@@ -101,6 +101,7 @@ sd = "1.0.0"
 watchexec = "2.8.0"
 duckdb = "2.0.1"
 ripgrep = "16.0.0"
+"npm:skills" = "1.9.1"
 
 [dotfiles]
 "~/.config/mise/config.toml" = { mode = "track" }
