@@ -5439,6 +5439,12 @@ aube = { path = "locks/npm-oxlint/1.87.0", digest = "sha256:fa3fe0a7d1858a740522
 backend = "npm:oxlint"
 specifiers = ["1.87.0"]
 
+[[tools."npm:skills"]]
+version = "1.9.1"
+aube = { path = "locks/npm-skills/1.9.1", digest = "sha256:7de71b07dedee84e13e20e5814af84ebff9ecd17812dc2ff2c8a554d88b7db48" }
+backend = "npm:skills"
+specifiers = ["1.9.1"]
+
 [[tools.opencode]]
 version = "2.4.2"
 backend = "aqua:anomalyco/opencode"
