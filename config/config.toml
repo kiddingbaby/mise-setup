@@ -117,6 +117,7 @@ dust = "1.2.8"
 sd = "1.0.0"
 duckdb = "2.0.1"
 ripgrep = "16.0.0"
+"npm:github:kiddingbaby/agents-install" = "v0.1.0"
 
 [dotfiles]
 "~/.config/mise/config.toml" = { mode = "track" }
