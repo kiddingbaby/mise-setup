@@ -20,12 +20,13 @@ python = "3.12.16"
 
 uv = "0.13.10"
 
-# Agent CLI 跟随最新稳定版，每 7 天自动检查更新，具体版本记录在 mise.lock。
+# Agent CLI：标记 latest 的工具每 7 天自动检查更新，具体版本记录在 mise.lock。
 codex = { version = "latest", auto_update = "7d" }
 pi = { version = "latest", auto_update = "7d" }
 claude = { version = "latest", auto_update = "7d" }
 gemini = { version = "latest", allow_builds = ["@github/keytar", "node-pty"], auto_update = "7d" }
 opencode = { version = "latest", auto_update = "7d" }
+"npm:@deepseek-ai/dsh" = "0.2.2-rc.5"
 
 cosign = "3.1.3"
 crane = "0.22.1"
@@ -72,7 +73,6 @@ promtool = { version = "3.16.0", auto_update = "7d" }
 "go:github.com/cweill/gotests/gotests" = "1.9.0"
 "npm:ccstatusline" = "2.2.34"
 "npm:@slidev/cli" = "53.1.0"
-"npm:@deepseek-ai/dsh" = "0.2.2-rc.5"
 act = "0.2.98"
 dagger = "0.21.12"
 grpcurl = "1.9.4"
