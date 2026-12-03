@@ -1,7 +1,7 @@
 [settings]
 idiomatic_version_file_enable_tools = ["node", "java", "python"]
 java.shorthand_vendor = "temurin"
-minimum_release_age = "2d"
+minimum_release_age = "3d"
 
 lockfile = true
 activate_aggressive = true
