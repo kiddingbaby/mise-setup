@@ -5,7 +5,7 @@ minimum_release_age = "3d"
 
 lockfile = true
 activate_aggressive = true
-minimum_release_age_excludes = ["claude", "codex", "pi", "gemini", "opencode", "npm:@deepseek-ai/dsh"]
+minimum_release_age_excludes = ["claude", "codex", "pi", "gemini", "npm:@opencode/cli", "npm:@deepseek-ai/dsh"]
 
 # 全局自动更新间隔；精确固定的版本仍需通过 mise upgrade --bump 升级。
 tool_update.global_auto = "7d"
@@ -27,7 +27,7 @@ codex = "latest"
 pi = "latest"
 claude = "latest"
 gemini = { version = "latest", allow_builds = ["@github/keytar", "node-pty"] }
-opencode = "latest"
+"npm:@opencode/cli" = { version = "latest", allow_builds = ["@opencode/cli"] }
 # DSH 保留本机已验证的 RC 版本；更新时显式选择版本并复核 skills/MCP。
 "npm:@deepseek-ai/dsh" = "0.2.2-rc.5"
 
