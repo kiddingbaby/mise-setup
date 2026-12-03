@@ -5,7 +5,7 @@ minimum_release_age = "3d"
 
 lockfile = true
 activate_aggressive = true
-minimum_release_age_excludes = ["claude", "codex", "pi", "gemini"]
+minimum_release_age_excludes = ["claude", "codex", "pi", "gemini", "opencode", "npm:@deepseek-ai/dsh"]
 
 # 精确钉版本 + 每个工具自己的 auto_update：不再用 "latest" 漂移，
 # 由 mise 负责刷新并清理旧版本。tool_update.global_auto 是兜底默认值。
