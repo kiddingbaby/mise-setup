@@ -4580,49 +4580,6 @@ url = "https://github.com/cli/cli/releases/download/v2.102.0/gh_2.102.0_windows_
 url_api = "https://api.github.com/repos/cli/cli/releases/assets/599854760"
 provenance = "github-attestations"
 
-[[tools."github:kiddingbaby/agents-install"]]
-version = "0.2.1"
-backend = "github:kiddingbaby/agents-install"
-specifiers = ["0.2.1"]
-
-[tools."github:kiddingbaby/agents-install".options]
-asset_pattern = "kiddingbaby-agents-install-*.tgz"
-
-[tools."github:kiddingbaby/agents-install"."platforms.linux-arm64"]
-checksum = "sha256:6be64090b1b7c8387679f763169ef86a03d4db20da042f94204e34afa805ea7a"
-url = "https://github.com/kiddingbaby/agents-install/releases/download/v0.2.1/kiddingbaby-agents-install-0.2.1.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agents-install/releases/assets/827212641"
-
-[tools."github:kiddingbaby/agents-install"."platforms.linux-arm64-musl"]
-checksum = "sha256:6be64090b1b7c8387679f763169ef86a03d4db20da042f94204e34afa805ea7a"
-url = "https://github.com/kiddingbaby/agents-install/releases/download/v0.2.1/kiddingbaby-agents-install-0.2.1.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agents-install/releases/assets/827212641"
-
-[tools."github:kiddingbaby/agents-install"."platforms.linux-x64"]
-checksum = "sha256:6be64090b1b7c8387679f763169ef86a03d4db20da042f94204e34afa805ea7a"
-url = "https://github.com/kiddingbaby/agents-install/releases/download/v0.2.1/kiddingbaby-agents-install-0.2.1.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agents-install/releases/assets/827212641"
-
-[tools."github:kiddingbaby/agents-install"."platforms.linux-x64-musl"]
-checksum = "sha256:6be64090b1b7c8387679f763169ef86a03d4db20da042f94204e34afa805ea7a"
-url = "https://github.com/kiddingbaby/agents-install/releases/download/v0.2.1/kiddingbaby-agents-install-0.2.1.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agents-install/releases/assets/827212641"
-
-[tools."github:kiddingbaby/agents-install"."platforms.macos-arm64"]
-checksum = "sha256:6be64090b1b7c8387679f763169ef86a03d4db20da042f94204e34afa805ea7a"
-url = "https://github.com/kiddingbaby/agents-install/releases/download/v0.2.1/kiddingbaby-agents-install-0.2.1.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agents-install/releases/assets/827212641"
-
-[tools."github:kiddingbaby/agents-install"."platforms.macos-x64"]
-checksum = "sha256:6be64090b1b7c8387679f763169ef86a03d4db20da042f94204e34afa805ea7a"
-url = "https://github.com/kiddingbaby/agents-install/releases/download/v0.2.1/kiddingbaby-agents-install-0.2.1.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agents-install/releases/assets/827212641"
-
-[tools."github:kiddingbaby/agents-install"."platforms.windows-x64"]
-checksum = "sha256:6be64090b1b7c8387679f763169ef86a03d4db20da042f94204e34afa805ea7a"
-url = "https://github.com/kiddingbaby/agents-install/releases/download/v0.2.1/kiddingbaby-agents-install-0.2.1.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agents-install/releases/assets/827212641"
-
 [[tools."github:kiddingbaby/agx"]]
 version = "0.3.0"
 backend = "github:kiddingbaby/agx"
