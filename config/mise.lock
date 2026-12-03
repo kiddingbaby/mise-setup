@@ -5443,10 +5443,10 @@ backend = "npm:ccstatusline"
 specifiers = ["2.2.34"]
 
 [[tools."npm:github:kiddingbaby/agents-install"]]
-version = "v0.1.0"
-aube = { path = "locks/npm-github-kiddingbaby-agents-install/v0.1.0", digest = "sha256:52ee301e46870791283c7c2f17b481f731e5c3cb57559c500628326b09a4963e" }
+version = "v0.2.0"
+aube = { path = "locks/npm-github-kiddingbaby-agents-install/v0.2.0", digest = "sha256:ea339fec34472593675649bccb0acc366f1654e4776b7d794940136fd296fbf2" }
 backend = "npm:github:kiddingbaby/agents-install"
-specifiers = ["v0.1.0"]
+specifiers = ["v0.2.0"]
 
 [[tools."npm:oxfmt"]]
 version = "0.72.0"
