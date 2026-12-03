@@ -114,6 +114,7 @@ ripgrep = "16.0.0"
 
 [dotfiles]
 "~/.config/mise/config.toml" = { mode = "track" }
+"~/.config/mise/locks" = { mode = "track" }
 "~/.config/mise/mise.lock" = { mode = "track" }
 
 [bootstrap.services.mise-history]

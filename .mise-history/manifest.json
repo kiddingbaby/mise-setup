@@ -8,6 +8,12 @@
       "variants": []
     },
     {
+      "path": "config/locks",
+      "autosave": true,
+      "encrypt": false,
+      "variants": []
+    },
+    {
       "path": "config/mise.lock",
       "autosave": true,
       "encrypt": false,
@@ -17,6 +23,38 @@
   "exclude": [],
   "recipients": [],
   "permissions": {
+    "config/locks/gemini/0.72.0~2b855d49/aube-lock.yaml": 384,
+    "config/locks/gemini/0.72.0~2b855d49/package.json": 384,
+    "config/locks/npm-ccstatusline/2.2.34/aube-lock.yaml": 384,
+    "config/locks/npm-ccstatusline/2.2.34/package.json": 384,
+    "config/locks/npm-deepseek-ai-dsh/0.2.2-rc.5/aube-lock.yaml": 384,
+    "config/locks/npm-deepseek-ai-dsh/0.2.2-rc.5/package.json": 384,
+    "config/locks/npm-oxfmt/0.72.0/aube-lock.yaml": 384,
+    "config/locks/npm-oxfmt/0.72.0/package.json": 384,
+    "config/locks/npm-oxlint/1.87.0/aube-lock.yaml": 384,
+    "config/locks/npm-oxlint/1.87.0/package.json": 384,
+    "config/locks/npm-playwright-mcp/0.0.83/aube-lock.yaml": 384,
+    "config/locks/npm-playwright-mcp/0.0.83/package.json": 384,
+    "config/locks/npm-skills/1.9.1/aube-lock.yaml": 384,
+    "config/locks/npm-skills/1.9.1/package.json": 384,
+    "config/locks/npm-slidev-cli/53.1.0/aube-lock.yaml": 384,
+    "config/locks/npm-slidev-cli/53.1.0/package.json": 384,
+    "config/locks/pypi-ansible-lint/26.10.1/pyproject.toml": 384,
+    "config/locks/pypi-ansible-lint/26.10.1/uv.lock": 384,
+    "config/locks/pypi-copier/9.19.1/pyproject.toml": 384,
+    "config/locks/pypi-copier/9.19.1/uv.lock": 384,
+    "config/locks/pypi-git-filter-repo/2.47.0/pyproject.toml": 384,
+    "config/locks/pypi-git-filter-repo/2.47.0/uv.lock": 384,
+    "config/locks/pypi-jc/1.26.0/pyproject.toml": 384,
+    "config/locks/pypi-jc/1.26.0/uv.lock": 384,
+    "config/locks/pypi-jinja2-cli/1.0.1/pyproject.toml": 384,
+    "config/locks/pypi-jinja2-cli/1.0.1/uv.lock": 384,
+    "config/locks/pypi-mitmproxy/12.2.3/pyproject.toml": 384,
+    "config/locks/pypi-mitmproxy/12.2.3/uv.lock": 384,
+    "config/locks/pypi-semgrep/1.178.0/pyproject.toml": 384,
+    "config/locks/pypi-semgrep/1.178.0/uv.lock": 384,
+    "config/locks/pypi-yamllint/1.38.0/pyproject.toml": 384,
+    "config/locks/pypi-yamllint/1.38.0/uv.lock": 384,
     "config/mise.lock": 384
   }
 }
