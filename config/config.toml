@@ -10,8 +10,11 @@ minimum_release_age_excludes = ["claude", "codex", "pi", "gemini", "npm:@opencod
 # 全局自动更新间隔；精确固定的版本仍需通过 mise upgrade --bump 升级。
 tool_update.global_auto = "7d"
 
-# DSH 依赖包名含 api-key；此值已核对为 npm 上公开的版本号。
-history.allow_secret_values = ["0.2.2-rc.5"]
+# DSH 的 api-key 包名触发同步扫描误报；仅放行已核对的公开版本和依赖图标识。
+history.allow_secret_values = [
+  "0.2.2-rc.5",
+  "0.2.2-rc.5(@deepseek-ai/cordis-plugin-loader@1.1.0)(@deepseek-ai/cordis@4.1.0)(@deepseek-ai/dsh-credentials@0.2.2-rc.5(@deepseek-ai/cordis@4.1.0))(@deepseek-ai/dsh-launch-environment@0.2.2-rc.5(@deepseek-ai/cordis@4.1.0))(@deepseek-ai/dsh-llm-deepseek@0.2.2-rc.5(0e9df337d9996c4d2d3641468ad074c2))(@deepseek-ai/dsh-llm@0.2.2-rc.5(@deepseek-ai/cordis@4.1.0)(@deepseek-ai/dsh-error@0.2.2-rc.5(@deepseek-ai/cordis@4.1.0)))",
+]
 
 [tools]
 # 运行时与包管理
