@@ -10,6 +10,9 @@ minimum_release_age_excludes = ["claude", "codex", "pi", "gemini", "npm:@opencod
 # 全局自动更新间隔；精确固定的版本仍需通过 mise upgrade --bump 升级。
 tool_update.global_auto = "7d"
 
+# DSH 依赖包名含 api-key；此值已核对为 npm 上公开的版本号。
+history.allow_secret_values = ["0.2.2-rc.5"]
+
 [tools]
 # 运行时与包管理
 node = "24.22.2"
