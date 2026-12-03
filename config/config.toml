@@ -7,88 +7,100 @@ lockfile = true
 activate_aggressive = true
 minimum_release_age_excludes = ["claude", "codex", "pi", "gemini", "opencode", "npm:@deepseek-ai/dsh"]
 
-# 全局自动检查间隔；精确固定的版本仍需通过 mise upgrade --bump 升级。
+# 全局自动更新间隔；精确固定的版本仍需通过 mise upgrade --bump 升级。
 tool_update.global_auto = "7d"
 
 [tools]
-chezmoi = "2.73.0"
-
+# 运行时与包管理
 node = "24.22.2"
 go = "1.27.4"
 java = "temurin-25.0.5.1+2.0.LTS"
 python = "3.12.16"
-
+# rust 工具链由 rustup 管理；mise 仅登记版本并暴露 shims，
+# 升级走 `rustup update`，不要用 mise 覆盖。
+rust = "1.99.1"
 uv = "0.13.10"
+pnpm = "12.24.0"
 
-# Agent CLI：标记 latest 的工具每 7 天自动检查更新，具体版本记录在 mise.lock。
-codex = { version = "latest", auto_update = "7d" }
-pi = { version = "latest", auto_update = "7d" }
-claude = { version = "latest", auto_update = "7d" }
-gemini = { version = "latest", allow_builds = ["@github/keytar", "node-pty"], auto_update = "7d" }
-opencode = { version = "latest", auto_update = "7d" }
+# Agent CLI：latest 沿用全局更新间隔，具体版本记录在 mise.lock。
+codex = "latest"
+pi = "latest"
+claude = "latest"
+gemini = { version = "latest", allow_builds = ["@github/keytar", "node-pty"] }
+opencode = "latest"
+# DSH 保留本机已验证的 RC 版本；更新时显式选择版本并复核 skills/MCP。
 "npm:@deepseek-ai/dsh" = "0.2.2-rc.5"
 
-cosign = "3.1.3"
+# Agent 配套工具与 MCP
+"npm:ccstatusline" = "2.2.34"
+"npm:skills" = "1.9.1"
+"npm:@playwright/mcp" = "0.0.83"
+"pipx:serena-agent" = { version = "2.1.0", uvx = false }
+
+# 语言开发与构建
+maven = "3.10.0"
+gradle = "9.8.1"
+"go:golang.org/x/tools/gopls" = "0.24.0"
+"go:golang.org/x/vuln/cmd/govulncheck" = "1.9.0"
+"go:github.com/go-delve/delve/cmd/dlv" = "1.27.2"
+"go:github.com/josharian/impl" = "1.5.0"
+"go:github.com/haya14busa/goplay/cmd/goplay" = "1.0.0"
+"go:github.com/cweill/gotests/gotests" = "1.9.0"
+protoc = "36.2"
+just = "1.59.0"
+task = "3.54.0"
+watchexec = "2.8.0"
+"pypi:copier" = "9.19.1"
+"pypi:jinja2-cli" = "1.0.1"
+"npm:@slidev/cli" = "53.1.0"
+
+# 部署、运维与网络
 crane = "0.22.1"
-fzf = "0.74.4"
-gitleaks = "8.30.1"
 restic = "0.18.1"
 direnv = "2.37.1"
 yq = "4.53.6"
 k9s = "0.51.0"
-gh = "2.102.0"
-ffmpeg = "9.0.2"
+helm = "3.21.3"
+kubectl = "1.35.4"
+kustomize = "5.7.1"
+promtool = "3.16.0"
+act = "0.2.98"
+dagger = "0.21.12"
+grpcurl = "1.9.4"
+hurl = "8.1.0"
+"pypi:mitmproxy" = "12.2.3"
+
+# 检查、格式化与安全
+cosign = "3.1.3"
+gitleaks = "8.30.1"
 ruff = "0.17.1"
 ty = "0.0.89"
 "npm:oxlint" = "1.87.0"
 "npm:oxfmt" = "0.72.0"
 golangci-lint = "2.15.0"
-maven = "3.10.0"
-gradle = "9.8.1"
-# rust 工具链由 rustup 管理；mise 仅登记版本并暴露 shims，
-# 升级走 `rustup update`，不要用 mise 覆盖。
-rust = "1.99.1"
-"go:golang.org/x/tools/gopls" = "0.24.0"
-"go:golang.org/x/vuln/cmd/govulncheck" = "1.9.0"
-helm = "3.21.3"
-kubectl = "1.35.4"
-kustomize = "5.7.1"
 shellcheck = "0.9.0"
 shfmt = "3.8.0"
-just = "1.59.0"
 actionlint = "1.7.12"
 hadolint = "2.14.0"
 pre-commit = "4.6.2"
 "pypi:ansible-lint" = "26.10.1"
 "pypi:yamllint" = "1.38.0"
-"pypi:copier" = "9.19.1"
 "go:github.com/hashicorp/hcl/v2/cmd/hclfmt" = "2.24.0"
-pnpm = "12.24.0"
-"pipx:serena-agent" = { version = "2.1.0", uvx = false }
-"npm:@playwright/mcp" = "0.0.83"
-promtool = { version = "3.16.0", auto_update = "7d" }
-"go:github.com/go-delve/delve/cmd/dlv" = "1.27.2"
-"go:github.com/josharian/impl" = "1.5.0"
-"go:github.com/haya14busa/goplay/cmd/goplay" = "1.0.0"
-"go:github.com/cweill/gotests/gotests" = "1.9.0"
-"npm:ccstatusline" = "2.2.34"
-"npm:@slidev/cli" = "53.1.0"
-act = "0.2.98"
-dagger = "0.21.12"
-grpcurl = "1.9.4"
 grype = "0.122.1"
-hurl = "8.1.0"
+syft = "1.51.1"
+"pypi:semgrep" = "1.178.0"
+lychee = "0.24.2"
+
+# 通用 CLI、编辑器与数据工具
+chezmoi = "2.73.0"
+gh = "2.102.0"
+fzf = "0.74.4"
+ffmpeg = "9.0.2"
 lazygit = "0.66.3"
 miller = "6.23.0"
-protoc = "36.2"
-syft = "1.51.1"
-task = "3.54.0"
 "aqua:boyter/scc" = "4.1.0"
-"pypi:mitmproxy" = "12.2.3"
-"pypi:semgrep" = "1.178.0"
 "pypi:jc" = "1.26.0"
 "pypi:git-filter-repo" = "2.47.0"
-"pypi:jinja2-cli" = "1.0.1"
 fd = "10.5.2"
 difftastic = "0.72.0"
 neovim = "0.12.6"
@@ -96,12 +108,9 @@ ast-grep = "0.51.3"
 bat = "0.26.1"
 delta = "0.22.0"
 dust = "1.2.8"
-lychee = "0.24.2"
 sd = "1.0.0"
-watchexec = "2.8.0"
 duckdb = "2.0.1"
 ripgrep = "16.0.0"
-"npm:skills" = "1.9.1"
 
 [dotfiles]
 "~/.config/mise/config.toml" = { mode = "track" }
