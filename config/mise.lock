@@ -5442,6 +5442,12 @@ aube = { path = "locks/npm-ccstatusline/2.2.34", digest = "sha256:ea50513f6efaac
 backend = "npm:ccstatusline"
 specifiers = ["2.2.34"]
 
+[[tools."npm:github:kiddingbaby/agents-install"]]
+version = "v0.1.0"
+aube = { path = "locks/npm-github-kiddingbaby-agents-install/v0.1.0", digest = "sha256:52ee301e46870791283c7c2f17b481f731e5c3cb57559c500628326b09a4963e" }
+backend = "npm:github:kiddingbaby/agents-install"
+specifiers = ["v0.1.0"]
+
 [[tools."npm:oxfmt"]]
 version = "0.72.0"
 aube = { path = "locks/npm-oxfmt/0.72.0", digest = "sha256:8cff19be82a82e83efe243f08fd8bf1a2a2f635f10384d070d7956209ddd9b44" }
