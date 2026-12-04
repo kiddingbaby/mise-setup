@@ -5479,6 +5479,12 @@ aube = { path = "locks/npm-slidev-cli/53.1.0", digest = "sha256:5a5911a0a248b712
 backend = "npm:@slidev/cli"
 specifiers = ["53.1.0"]
 
+[[tools."npm:add-mcp"]]
+version = "2.6.1"
+aube = { path = "locks/npm-add-mcp/2.6.1", digest = "sha256:5caf185b70dc38e66667a752bc5cd24a05d4446da2ec96f7532670b01daaff85" }
+backend = "npm:add-mcp"
+specifiers = ["2.6.1"]
+
 [[tools."npm:ccstatusline"]]
 version = "2.2.34"
 aube = { path = "locks/npm-ccstatusline/2.2.34", digest = "sha256:ea50513f6efaac9c306764bc2d4dea2f3f38268a74d6dc304550afb887794b59" }

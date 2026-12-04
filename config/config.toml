@@ -40,6 +40,7 @@ gemini = { version = "latest", allow_builds = ["@github/keytar", "node-pty"] }
 # Agent 配套工具与 MCP
 "npm:ccstatusline" = "2.2.34"
 "npm:skills" = "1.9.1"
+"npm:add-mcp" = "2.6.1"
 "npm:@playwright/mcp" = "0.0.83"
 "pipx:serena-agent" = { version = "2.1.0", uvx = false }
 

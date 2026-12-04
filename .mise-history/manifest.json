@@ -25,6 +25,8 @@
   "permissions": {
     "config/locks/gemini/0.72.0~2b855d49/aube-lock.yaml": 384,
     "config/locks/gemini/0.72.0~2b855d49/package.json": 384,
+    "config/locks/npm-add-mcp/2.6.1/aube-lock.yaml": 384,
+    "config/locks/npm-add-mcp/2.6.1/package.json": 384,
     "config/locks/npm-ccstatusline/2.2.34/aube-lock.yaml": 384,
     "config/locks/npm-ccstatusline/2.2.34/package.json": 384,
     "config/locks/npm-deepseek-ai-dsh/0.2.2-rc.5/aube-lock.yaml": 384,
