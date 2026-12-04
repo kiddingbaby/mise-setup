@@ -4581,47 +4581,47 @@ url_api = "https://api.github.com/repos/cli/cli/releases/assets/599854760"
 provenance = "github-attestations"
 
 [[tools."github:kiddingbaby/agx"]]
-version = "0.3.0"
+version = "0.3.1"
 backend = "github:kiddingbaby/agx"
-specifiers = ["0.3.0"]
+specifiers = ["0.3.1"]
 
 [tools."github:kiddingbaby/agx".options]
 asset_pattern = "kiddingbaby-agx-*.tgz"
 
 [tools."github:kiddingbaby/agx"."platforms.linux-arm64"]
-checksum = "sha256:b10b1a8f91250501b767d850265c2b6a420b4390a77d47a51187da0d0a56b908"
-url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.0/kiddingbaby-agx-0.3.0.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/827376205"
+checksum = "sha256:f06c046168a3f2b036cd92cb330035f8f172c88dbdbe5aab46a0d3add1f59853"
+url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.1/kiddingbaby-agx-0.3.1.tgz"
+url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/830288826"
 
 [tools."github:kiddingbaby/agx"."platforms.linux-arm64-musl"]
-checksum = "sha256:b10b1a8f91250501b767d850265c2b6a420b4390a77d47a51187da0d0a56b908"
-url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.0/kiddingbaby-agx-0.3.0.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/827376205"
+checksum = "sha256:f06c046168a3f2b036cd92cb330035f8f172c88dbdbe5aab46a0d3add1f59853"
+url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.1/kiddingbaby-agx-0.3.1.tgz"
+url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/830288826"
 
 [tools."github:kiddingbaby/agx"."platforms.linux-x64"]
-checksum = "sha256:b10b1a8f91250501b767d850265c2b6a420b4390a77d47a51187da0d0a56b908"
-url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.0/kiddingbaby-agx-0.3.0.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/827376205"
+checksum = "sha256:f06c046168a3f2b036cd92cb330035f8f172c88dbdbe5aab46a0d3add1f59853"
+url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.1/kiddingbaby-agx-0.3.1.tgz"
+url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/830288826"
 
 [tools."github:kiddingbaby/agx"."platforms.linux-x64-musl"]
-checksum = "sha256:b10b1a8f91250501b767d850265c2b6a420b4390a77d47a51187da0d0a56b908"
-url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.0/kiddingbaby-agx-0.3.0.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/827376205"
+checksum = "sha256:f06c046168a3f2b036cd92cb330035f8f172c88dbdbe5aab46a0d3add1f59853"
+url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.1/kiddingbaby-agx-0.3.1.tgz"
+url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/830288826"
 
 [tools."github:kiddingbaby/agx"."platforms.macos-arm64"]
-checksum = "sha256:b10b1a8f91250501b767d850265c2b6a420b4390a77d47a51187da0d0a56b908"
-url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.0/kiddingbaby-agx-0.3.0.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/827376205"
+checksum = "sha256:f06c046168a3f2b036cd92cb330035f8f172c88dbdbe5aab46a0d3add1f59853"
+url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.1/kiddingbaby-agx-0.3.1.tgz"
+url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/830288826"
 
 [tools."github:kiddingbaby/agx"."platforms.macos-x64"]
-checksum = "sha256:b10b1a8f91250501b767d850265c2b6a420b4390a77d47a51187da0d0a56b908"
-url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.0/kiddingbaby-agx-0.3.0.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/827376205"
+checksum = "sha256:f06c046168a3f2b036cd92cb330035f8f172c88dbdbe5aab46a0d3add1f59853"
+url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.1/kiddingbaby-agx-0.3.1.tgz"
+url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/830288826"
 
 [tools."github:kiddingbaby/agx"."platforms.windows-x64"]
-checksum = "sha256:b10b1a8f91250501b767d850265c2b6a420b4390a77d47a51187da0d0a56b908"
-url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.0/kiddingbaby-agx-0.3.0.tgz"
-url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/827376205"
+checksum = "sha256:f06c046168a3f2b036cd92cb330035f8f172c88dbdbe5aab46a0d3add1f59853"
+url = "https://github.com/kiddingbaby/agx/releases/download/v0.3.1/kiddingbaby-agx-0.3.1.tgz"
+url_api = "https://api.github.com/repos/kiddingbaby/agx/releases/assets/830288826"
 
 [[tools.gitleaks]]
 version = "8.30.1"
