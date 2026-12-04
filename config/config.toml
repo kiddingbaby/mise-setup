@@ -118,7 +118,6 @@ dust = "1.2.8"
 sd = "1.0.0"
 duckdb = "2.0.1"
 ripgrep = "16.0.0"
-"github:kiddingbaby/agx" = { version = "0.3.1", asset_pattern = "kiddingbaby-agx-*.tgz", strip_components = 1, bin_path = "bin", rename_exe = { "agx.mjs" = "agx" } }
 
 [dotfiles]
 "~/.config/mise/config.toml" = { mode = "track" }
